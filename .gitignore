@@ -1,0 +1,21 @@
+# Ignore specific file
+for_test.c
+
+# C build files
+*.o
+*.out
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Flask / web
+instance/
+*.db
+
+# OS / editors
+.DS_Store
+.vscode/
